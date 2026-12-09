@@ -1,7 +1,7 @@
 {
   "pack": {
     "pack_format": 61,
-    "supported_formats":,
-    "description": "10-Slot Clickable Homes in Chat"
+    "supported_formats": {"min_inclusive": 48, "max_inclusive": 99},
+    "description": "10-Slot Clickable Chat Homes"
   }
 }
