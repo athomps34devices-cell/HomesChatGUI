@@ -4,6 +4,10 @@ execute as @a if score @s dh_id = #counter dh_next_id = #counter dh_next_id run 
 scoreboard players enable @a home
 scoreboard players enable @a sethome
 scoreboard players enable @a delhome
+scoreboard players enable @a homes
+
+execute as @a[scores={homes=1..}] run function homeschatgui:open_menu
+scoreboard players reset @a[scores={homes=1..}] homes
 
 execute as @a[scores={home=99}] run function homeschatgui:open_menu
 execute as @a[scores={home=1..10}] run function homeschatgui:do_tp
