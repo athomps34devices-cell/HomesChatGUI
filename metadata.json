@@ -1,0 +1,10 @@
+{
+  "id": "homes-chat-gui",
+  "name": "HomesChatGUI",
+  "version": "1.2.0",
+  "description": "HomesChatGUI adds a home interface inside the chat and a 10-slot GUI to set homes in your world.",
+  "authors": ["The Nerds Society"],
+  "main": "main.lua",
+  "api": 1,
+  "minecraft": ["26.3"]
+}
